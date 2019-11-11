@@ -171,19 +171,3 @@ And once you introduce them, you then need to write your code so that it account
 left and right. This is a whole new set of rules, as opposed to manipulating the width of elements or their positioning.
 Actually, floats are pretty similar to the dynamics of riding an escalator, 
 and I am going to show how they can be used alongside the clear property to create crystal-clear relationships within divs. 
-This way, the next time you try to use floats in your code, you won’t encounter any surprises.
-Floats: Left and Right.
-The Clear Property.
-Scalable and Modular
-Architecture for CSS
-A flexible guide to developing sites small and large.
-“SMACSS is becoming one of the most useful contributions to front-end discussions in years” *
-I’ve been analyzing my process (and the process of those around me) 
-and figuring out how best to structure code for projects on a larger scale. 
-What I've found is a process that works equally well for sites small and large.
-SMACSS (pronounced “smacks”) is more style guide than rigid framework. 
-There is no library within here for you to download or install. 
-There is no git repository for you to clone. 
-SMACSS is a way to examine your design process and as a way to fit those rigid frameworks into a flexible thought process. 
-It is an attempt to document a consistent approach to site development when using CSS. And really, 
-who isn’t building a site with CSS these days?!
