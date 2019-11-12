@@ -1,4 +1,4 @@
-JQuery
+**# JQuery**
 
 offers a simple way to achieve a variety of common JavaScript tasks quickly and consistently, across all major browsers and without any fallback code needed.
 
@@ -21,7 +21,7 @@ The jQuery element selector selects elements based on the element name.
 
 You can select all <p>elements on a page like this: $("p")
 
-Pair Programming
+**# Pair Programming**
 
 pair programming involves two roles: the Driver and the Navigator.
 
